@@ -1,6 +1,6 @@
 # Python Ray Tracer - Iterative Implementation and Evaluation
 
-A fully self-contained **ray tracer built from scratch in Python**, developed as part of my major project for *COSC3000: Visualization, Computer Graphics & Data Analysis*.
+A fully self-contained **ray tracer built from scratch in Python**, developed as part of my major project for *COSC3000 Visualization, Computer Graphics & Data Analysis*.
 
 This project incrementally implements the core components of a ray tracer, including lighting, reflection, refraction, textures, and bump mapping, entirely using fundamental mathematics and no external rendering engines.
 
@@ -43,8 +43,9 @@ The renderer supports reflective, refractive, and textured surfaces and outputs 
 ## Example Output
 Rendered example:
 
+<img width="1255" height="837" alt="image" src="https://github.com/user-attachments/assets/872a7bf0-eca0-4a1c-9c36-92cdb07dc5bd" />
 
-*(Shows reflections, refractions, and bump-mapped surfaces.)*
+*(Shows reflections, refractions, textures, and bump-mapped surfaces.)*
 
 ---
 
@@ -60,20 +61,16 @@ Rendered example:
     ```bash
     pip install numpy pillow matplotlib
 
-
 3. Run the ray tracer:
 
     ```bash
     python raytracer.py
-
 
 4. Adjust the Yaw and Pitch sliders in the GUI and click Render to explore the scene interactively.
 
 ---
 
 ## Report
-The full report, *“Iterative Implementation and Evaluation of a Basic Ray Tracer”* is available in docs/Major_Project_Report.pdf
-.
-It details the mathematical foundations, implementation steps, and results from each development iteration.
+The full report, [Iterative Implementation and Evaluation of a Basic Ray Tracer](docs/Major_Project_Report.pdf), details the mathematical foundations, implementation steps, and results from each development iteration.
 
 
